@@ -1,0 +1,40 @@
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 8%;
+  background: #f8f9fc;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.content {
+  flex: 1;
+  max-width: 600px;
+
+  h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    color: #111;
+    margin-bottom: 1rem;
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 2rem;
+  }
+}
+
+.imageWrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.bannerImg {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
